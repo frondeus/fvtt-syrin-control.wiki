@@ -1,5 +1,3 @@
-# Setup: CSV method
-
 > Warning: Currently FoundryVTT **DOES NOT** support uploading CSV files natively
 > If you run FoundryVTT locally, you need to place the CSV file manually to desired folder,
 > In case of ForgeVTT (hosting) you need to upload it by using AssetsManager as a JPG file and then change file extension back to CSV,
