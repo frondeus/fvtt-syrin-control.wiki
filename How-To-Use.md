@@ -1,3 +1,5 @@
+[[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/setup_scene.gif]]
+
 ![Usage](https://user-images.githubusercontent.com/1165825/142780722-85a9163b-4afa-4f61-b2be-df89519194e0.png)
 
 First of all in Playlists tab you have a new section "Syrinscape Online".
