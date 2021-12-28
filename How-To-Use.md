@@ -1,35 +1,42 @@
+## How To Change Mood
+[[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/demo.gif]]
+
+## How To Setup a Scene
 [[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/setup_scene.gif]]
 
-![Usage](https://user-images.githubusercontent.com/1165825/142780722-85a9163b-4afa-4f61-b2be-df89519194e0.png)
-
-First of all in Playlists tab you have a new section "Syrinscape Online".
-Here you can see currently playing mood (1 & 2)
-You can select new mood by first selecting the soundset (1) and then mood (2).
-
-Below there are control buttons (3 & 4 & 5).
-
-- Play/Stop button (3)
-- Add to playlist (4)
-- Open Elements window (A)
-
-Below control buttons you can see playlist (6). Here you can keep frequently used moods that are not significant enough to make them as a separate Foundry Scene.
-
-You can either Play/Stop the entry (7) or remove it (8) from the list.
-
-Last but not least - the most interesting feature - Scene synchronization.
-
-Each FoundryVTT scene can (but doesn't have to) have linked Syrinscape Mood. Whenever GM activates the scene, mood will be switched!
-For example you might have a dungeon, or a tavern, and whenever players go there, bam! A nice mood to increase imersion.
+Each FoundryVTT scene can (but doesn't have to) have linked Syrinscape Mood. Whenever GM activates the scene, the mood will be switched!
+For example, you might have a dungeon or a tavern, and whenever players go there bam! A nice mood to increase immersion.
 
 Please keep in mind, that Syrinscape is a global experience - All players will hear exactly the same sound.
-That means, you cannot switch only one player to new epic Scene while the rest stays in the tavern. All players are going to hear epic music.
+That means you cannot switch only one player to a new epic Scene while the rest stays in the tavern. All players are going to hear epic music.
 
-Use dropdown menus (9 & 10) to set mood for a scene.
+Use dropdown menus to set the mood for a scene.
 
-And finally, Syrinscape One-Shots. Here you have a list of currently available sounds like a swing of a sword or gunshot. You can either play it (and keep the window opened as a DJ console) (11), or you can generate handy macro and save your favorite one-shots for later (12).
+## How To Access Global One-Shot Elements
+[[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/global_elements.gif]]
+
+Here you have a list of currently available sounds like a swing of a sword or gunshot. You can either play it (and keep the window opened as a DJ console), or you can generate a handy macro and save your favorite one-shots for later.
 
 All macros are available in the standard macro folder.
 
-You can use macros for one-shots even those not present for current playing soundset.
+## How To Access One-Shot Elements From Soundset
+[[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/soundset_elements.gif]]
 
+You can use macros for one-shots even those not present for the current playing soundset.
 
+## How to Add to Playlist
+First of all, in the Playlists tab, you have a new section "Syrinscape Online".
+Here you can see currently playing mood, mood available for a given scene, and moods added to the playlist.
+
+[[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/add_to_playlist_1.gif]]
+
+When you select a mood from the dropdown list, you can see three buttons:
+- Play/Stop button
+- Add to playlist
+- Open Elements window
+
+[[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/add_to_playlist_2.gif]]
+
+Below control buttons you can see the playlist. Here you can keep frequently used moods that are not significant enough to make them as a separate Foundry Scene.
+
+You can either Play/Stop the entry, see elements linked to the mood, or remove the entry from the list.
