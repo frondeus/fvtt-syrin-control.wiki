@@ -11,7 +11,7 @@ Click "Copy" button.
 
 Next go to Module Settings in Foundry VTT and paste the token in "Auth Token" field.
 
-![Setup 2](https://user-images.githubusercontent.com/1165825/142780756-4e4a23b7-b511-4e22-afbd-8012435e59b1.png)
+![Setup 2](https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/setup/setup_auth_token.png)
 
 ## 2. Choose Online API as synchronization method
 
@@ -52,7 +52,7 @@ cors_proxy
 Now, with CORS (+ HTTPS nginx) running, go to Module Settings and modify "Syrinscape API address".
 Prepend it with `http://localhost:8000/` or `https://localhost:8443`. Exact value depends on your setup.
 
-![Setup 7](https://user-images.githubusercontent.com/1165825/142780850-bbbf2948-f512-40e0-b5fb-e7942a1748c6.png)
+![Setup 3](https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/setup/set_proxy.png)
 
 Thats it! No CSV, no hassle.
 
