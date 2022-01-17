@@ -1,0 +1,7 @@
+## Why I can't hear sounds?
+First of all, SyrinControl does not play sounds and moods in Foundry.
+Each player needs to open Syrinscape Online Player and link to your Syrinscape account.
+
+If it doesn't work: Check if Syrinscape Online Player shows currently playing sound and if its changes whenever you change the active scene.
+
+If it still doesn't work: Please create an issue :)
