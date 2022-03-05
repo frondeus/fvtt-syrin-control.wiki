@@ -16,4 +16,4 @@ Click "Copy" button.
 
 Next go to Module Settings in Foundry VTT and paste the token in "Auth Token" field.
 
-![Setup 2](https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/setup/setup_auth_token.png)
+![Setup 2](https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/setup/setup_auth_token2.png)
