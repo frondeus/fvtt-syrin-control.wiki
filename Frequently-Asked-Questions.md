@@ -1,4 +1,7 @@
-## Why can't I hear sounds?
+## Does it support Foundry V10?
+The beta 0.4.0 does!
+
+## Why can't I hear sounds? (0.3.x)
 First of all, SyrinControl does not play sounds and moods in Foundry.
 Each player needs to open Syrinscape Online Player and link to your Syrinscape account.
 
