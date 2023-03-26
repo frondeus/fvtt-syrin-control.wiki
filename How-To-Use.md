@@ -1,3 +1,8 @@
+> NOTE
+> This documentation is obsolete; the README and release notes are a better source of "HowTo".
+> Also, there is a video guide here: https://www.youtube.com/watch?v=nHGWU5m5atU
+
+
 ## How To Change Mood
 [[https://github.com/frondeus/fvtt-syrin-control/raw/master/docs/demo.gif]]
 
