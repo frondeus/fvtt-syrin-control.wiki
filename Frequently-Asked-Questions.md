@@ -1,5 +1,5 @@
 ## Does it support Foundry V10?
-The beta 0.4.0 does!
+The 0.4.0 does!
 
 ## Why is there no connection between mood and scene?
 There is!
